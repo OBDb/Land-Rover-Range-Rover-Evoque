@@ -1,8 +1,8 @@
 command_id: '751.222077'
 test_cases:
 - expected_values:
-    EVOQUE_TP_FR: 2.36156
-  response: 7590562207700AC
+    EVOQUE_TP_FR: 2.34783
+  response: 7590562207700AB
 - expected_values:
     EVOQUE_TP_FR: 2.66362
   response: 7590562207700C2
