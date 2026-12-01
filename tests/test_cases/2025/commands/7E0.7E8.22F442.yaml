@@ -1,14 +1,11 @@
 command_id: 7E0.7E8.22F442
 test_cases:
 - expected_values:
-    EVOQUE_RANGE_ROVER_BAT_V: 12.18
-  response: 7E80562F4422F94
-- expected_values:
-    EVOQUE_RANGE_ROVER_BAT_V: 12.26
-  response: 7E80562F4422FE4
+    EVOQUE_RANGE_ROVER_BAT_V: 11.76
+  response: 7E80562F4422DF0
 - expected_values:
     EVOQUE_RANGE_ROVER_BAT_V: 14.08
   response: 7E80562F4423700
 - expected_values:
-    EVOQUE_RANGE_ROVER_BAT_V: 14.34
-  response: 7E80562F4423804
+    EVOQUE_RANGE_ROVER_BAT_V: 14.62
+  response: 7E80562F442391C

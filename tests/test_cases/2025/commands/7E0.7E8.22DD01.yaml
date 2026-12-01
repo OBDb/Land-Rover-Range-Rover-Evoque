@@ -18,3 +18,9 @@ test_cases:
 - expected_values:
     EVOQUE_RANGE_ROVER_ODO: 42542
   response: 7E80662DD0100A62E
+- expected_values:
+    EVOQUE_RANGE_ROVER_ODO: 42555
+  response: 7E80662DD0100A63B
+- expected_values:
+    EVOQUE_RANGE_ROVER_ODO: 42557
+  response: 7E80662DD0100A63D
