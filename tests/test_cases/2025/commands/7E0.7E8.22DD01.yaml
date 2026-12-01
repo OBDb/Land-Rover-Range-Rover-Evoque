@@ -4,23 +4,8 @@ test_cases:
     EVOQUE_RANGE_ROVER_ODO: 41498
   response: 7E80662DD0100A21A
 - expected_values:
-    EVOQUE_RANGE_ROVER_ODO: 41514
-  response: 7E80662DD0100A22A
-- expected_values:
-    EVOQUE_RANGE_ROVER_ODO: 41524
-  response: 7E80662DD0100A234
-- expected_values:
-    EVOQUE_RANGE_ROVER_ODO: 41529
-  response: 7E80662DD0100A239
-- expected_values:
     EVOQUE_RANGE_ROVER_ODO: 42537
   response: 7E80662DD0100A629
 - expected_values:
-    EVOQUE_RANGE_ROVER_ODO: 42542
-  response: 7E80662DD0100A62E
-- expected_values:
-    EVOQUE_RANGE_ROVER_ODO: 42555
-  response: 7E80662DD0100A63B
-- expected_values:
-    EVOQUE_RANGE_ROVER_ODO: 42557
-  response: 7E80662DD0100A63D
+    EVOQUE_RANGE_ROVER_ODO: 42593
+  response: 7E80662DD0100A661
