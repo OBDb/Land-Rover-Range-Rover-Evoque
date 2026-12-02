@@ -7,5 +7,5 @@ test_cases:
     EVOQUE_RANGE_ROVER_RPM: 1471.5
   response: 7E80562F40C16FE
 - expected_values:
-    EVOQUE_RANGE_ROVER_RPM: 3797.5
-  response: 7E80562F40C3B56
+    EVOQUE_RANGE_ROVER_RPM: 3939
+  response: 7E80562F40C3D8C
