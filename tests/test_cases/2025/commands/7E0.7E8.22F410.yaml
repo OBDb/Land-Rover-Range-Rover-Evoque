@@ -7,5 +7,5 @@ test_cases:
     EVOQUE_RANGE_ROVER_MAF: 20.47
   response: 7E80562F41007FF
 - expected_values:
-    EVOQUE_RANGE_ROVER_MAF: 74.94
-  response: 7E80562F4101D46
+    EVOQUE_RANGE_ROVER_MAF: 116.47
+  response: 7E80562F4102D7F
