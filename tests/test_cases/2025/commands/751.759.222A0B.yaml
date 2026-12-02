@@ -1,8 +1,8 @@
 command_id: 751.759.222A0B
 test_cases:
 - expected_values:
-    EVOQUE_TT_FR: 4
-  response: 75904622A0B36
+    EVOQUE_TT_FR: -1
+  response: 75904622A0B31
 - expected_values:
     EVOQUE_TT_FR: 30
   response: 75904622A0B50

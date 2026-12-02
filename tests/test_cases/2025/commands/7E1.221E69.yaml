@@ -1,8 +1,8 @@
 command_id: 7E1.221E69
 test_cases:
 - expected_values:
-    EVOQUE_ATF_T: 11
-  response: 7E904621E6933
+    EVOQUE_ATF_T: 6
+  response: 7E904621E692E
 - expected_values:
     EVOQUE_ATF_T: 85
   response: 7E904621E697D
