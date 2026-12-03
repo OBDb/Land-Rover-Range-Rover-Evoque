@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F405
 test_cases:
 - expected_values:
-    EVOQUE_RANGE_ROVER_COOLANT_TEMP: 8
-  response: 7E80462F40530
+    EVOQUE_RANGE_ROVER_COOLANT_TEMP: 6
+  response: 7E80462F4052E
 - expected_values:
     EVOQUE_RANGE_ROVER_COOLANT_TEMP: 92
   response: 7E80462F40584
