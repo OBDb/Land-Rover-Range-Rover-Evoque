@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2203DD
+test_cases:
+- expected_values:
+    EVOQUE_BOOST_P_ACTUATOR: 0
+  response: 7E8056203DD0000
+- expected_values:
+    EVOQUE_BOOST_P_ACTUATOR: 0.60731
+  response: 7E8056203DD00C7

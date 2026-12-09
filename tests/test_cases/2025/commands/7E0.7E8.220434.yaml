@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.220434
+test_cases:
+- expected_values:
+    EVOQUE_DIST_SINCE_DPF_REGEN: 188878
+  response: 7E8076204340002E1CE
+- expected_values:
+    EVOQUE_DIST_SINCE_DPF_REGEN: 188909
+  response: 7E8076204340002E1ED

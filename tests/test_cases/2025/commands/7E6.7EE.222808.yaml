@@ -1,0 +1,10 @@
+command_id: 7E6.7EE.222808
+test_cases:
+- expected_values:
+    EVOQUE_FL_WHL_SPD_7E6: 0
+    EVOQUE_FR_WHL_SPD_7E6: 0
+    EVOQUE_RL_WHL_SPD_7E6: 0
+    EVOQUE_RR_WHL_SPD_7E6: 0
+  response: |-
+    7EE100B622808000000
+    7EE2100000000000000

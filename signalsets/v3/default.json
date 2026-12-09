@@ -80,7 +80,7 @@
   "signals": [
     {"id": "EVOQUE_TP_RL", "path": "Tires", "fmt": { "len": 16, "max": 899.79, "mul": 0.01373, "unit": "bars" }, "name": "Rear left tire pressure", "suggestedMetric": "rearLeftTirePressure"}
   ]},
-{ "hdr": "751", "dbg": true, "cmd": {"22": "207A"}, "freq": 15,
+{ "hdr": "751", "cmd": {"22": "207A"}, "freq": 15, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "EVOQUE_SPARE_TIRE_P", "path": "Tires", "fmt": { "len": 16, "max": 89949, "mul": 1372549, "div": 1000000, "unit": "kilopascal" }, "name": "Spare tire pressure"}
   ]},
@@ -286,7 +286,7 @@
   "signals": [
     {"id": "EVOQUE_DIST_NEXT", "path": "Trips", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Distance to next maintenance"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "03DD"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "03DD"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "EVOQUE_BOOST_P_ACTUATOR", "path": "Engine", "fmt": { "len": 16, "max": 200, "mul": 40, "div": 13107, "unit": "percent" }, "name": "Boost pressure actuator - controlled output"}
   ]},
@@ -302,19 +302,19 @@
   "signals": [
     {"id": "EVOQUE_RANGE_ROVER_ENGINE_OIL_VOLUME_GAL", "path": "Engine", "fmt": { "len": 8, "max": 6.7363, "mul": 0.0264172, "unit": "gallons" }, "name": "Oil volume"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "03F4"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "03F4"}, "freq": 5, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "EVOQUE_EXH_GAS_T_SENS_1", "path": "Engine", "fmt": { "len": 8, "max": 1275, "mul": 5, "unit": "celsius" }, "name": "Exhaust gas temperature sensor 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "03F5"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "03F5"}, "freq": 5, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "EVOQUE_EXH_GAS_T_SENS_2", "path": "Engine", "fmt": { "len": 8, "max": 1275, "mul": 5, "unit": "celsius" }, "name": "Exhaust gas temperature sensor 2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "03F6"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "03F6"}, "freq": 5, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "EVOQUE_EXH_GAS_T_SENS_3", "path": "Engine", "fmt": { "len": 8, "max": 1275, "mul": 5, "unit": "celsius" }, "name": "Exhaust gas temperature sensor 3"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0415"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0415"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "EVOQUE_EOP", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "kilopascal" }, "name": "Engine oil pressure"}
   ]},
@@ -322,11 +322,11 @@
   "signals": [
     {"id": "EVOQUE_FUEL_T_SENS", "path": "Fuel", "fmt": { "len": 16, "max": 511, "min": -511, "mul": 39, "div": 2500, "sign": true, "unit": "celsius" }, "name": "Fuel temperature sensor A"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0430"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0430"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "EVOQUE_EXH_GAS_VOLUMETRIC", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "unknown" }, "name": "Exhaust gas volumetric flow rate"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0434"}, "freq": 30,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0434"}, "freq": 30, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "EVOQUE_DIST_SINCE_DPF_REGEN", "path": "Trips", "fmt": { "len": 32, "max": 4294967295, "unit": "scalar" }, "name": "Distance since last DPF regen"}
   ]},
@@ -334,7 +334,7 @@
   "signals": [
     {"id": "EVOQUE_AIR_CHG_T", "path": "Battery", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Air charge temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "051D"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "051D"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "EVOQUE_CYL_HEAD_T", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Cylinder head temperature"}
   ]},
@@ -342,7 +342,7 @@
   "signals": [
     {"id": "EVOQUE_INTERCOOLER_OUTLET_T_B1", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Intercooler outlet air temperature B1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0522"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0522"}, "freq": 5, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "EVOQUE_FUEL_T", "path": "Fuel", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Fuel temperature a"}
   ]},
@@ -375,7 +375,7 @@
   "signals": [
     {"id": "EVOQUE_IAT_B2", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Intake air temperature B2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "057B"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "057B"}, "freq": 5, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "EVOQUE_TOO_HIGH_OIL_T", "path": "Battery", "fmt": {"bix": 13, "len": 1, "max": 1, "unit": "offon" }, "name": "Too high oil temperature in turbocharger bearings"}
   ]},
@@ -383,27 +383,27 @@
   "signals": [
     {"id": "EVOQUE_TURBOCHARGER_T_TOO", "path": "Battery", "fmt": {"bix": 21, "len": 1, "max": 1, "unit": "offon" }, "name": "Turbocharger temperature too high"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "05A4"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "05A4"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "EVOQUE_OIL_PMP_SOLENOID_POS", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Oil pump solenoid position"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "05C8"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "05C8"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "EVOQUE_EGR_LOW_P", "path": "Engine", "fmt": {"bix": 7, "len": 1, "max": 0.01, "div": 100, "unit": "offon" }, "name": "Exhaust gas recirculation low pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "05D6"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "05D6"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "EVOQUE_AUXILIARY_CLT_PMP", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Auxiliary coolant pump, desired value"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "05D9"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "05D9"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "EVOQUE_PISTON_COOLING_INJ", "path": "Engine", "fmt": {"bix": 7, "len": 1, "max": 0.00305, "mul": 40, "div": 13107, "unit": "offon" }, "name": "Piston cooling injector valve"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "05DA"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "05DA"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "EVOQUE_CLT_PMP_VARIABLE", "path": "Engine", "fmt": {"bix": 7, "len": 1, "max": 0.392, "mul": 20, "div": 51, "unit": "offon" }, "name": "Coolant pump variable flow drive position - measured"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "05DB"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "05DB"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "EVOQUE_CLT_PMP_VARIABLE_V", "path": "Battery", "fmt": {"bix": 7, "len": 1, "max": 0.000976, "mul": 64, "div": 65535, "unit": "offon" }, "name": "Coolant pump variable flow drive position sensor voltage"}
   ]},
@@ -415,7 +415,7 @@
   "signals": [
     {"id": "EVOQUE_VARIABLE_VLV_CTRL_T", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Variable valve control system oil temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "061B"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "061B"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "EVOQUE_QTY_CORR_CYL_1", "path": "Engine", "fmt": {           "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "unknown" }, "name": "Quantity correction for, cylinder 1"},
     {"id": "EVOQUE_QTY_CORR_CYL_2", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "unknown" }, "name": "Quantity correction for, cylinder 2"},
@@ -446,7 +446,7 @@
   "signals": [
     {"id": "EVOQUE_CALC_ENG_TQ", "path": "Engine", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "newtonMeters" }, "name": "Calculated engine torque"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "6310"}, "freq": 0.25,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "6310"}, "freq": 0.25, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "EVOQUE_GEAR_DISPLAY_RAW_CNT", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Gear display, raw count"}
   ]},
@@ -698,7 +698,7 @@
   "signals": [
     {"id": "EVOQUE_TOT_DIST", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Total distance", "suggestedMetric": "odometer"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "1E7E"}, "freq": 1,
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1E7E"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "EVOQUE_CLU_FILLING_P",   "path": "Transmission", "fmt": {           "len": 16, "max": 65535, "unit": "unknown" }, "name": "Clutch a filling pressure"},
     {"id": "EVOQUE_CLU_B_FILLING_P", "path": "Transmission", "fmt": {"bix": 16, "len": 16, "max": 65535, "unit": "unknown" }, "name": "Clutch b filling pressure"},
@@ -710,7 +710,7 @@
   "signals": [
     {"id": "EVOQUE_TRANSFER_CASE_HIGH_1_0", "path": "Trips", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "offon" }, "name": "Transfer case high, 1/low, 0 range"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "D9E0"}, "freq": 0.25,
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "D9E0"}, "freq": 0.25, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "EVOQUE_ENG_TQ", "path": "Engine", "fmt": { "len": 8, "max": 920, "min": -100, "mul": 4, "add": -100, "unit": "newtonMeters" }, "name": "Engine torque"}
   ]},
@@ -718,7 +718,7 @@
   "signals": [
     {"id": "EVOQUE_RANGE_ROVER_DD01_RAW", "path": "Drivetrain", "fmt": { "len": 24, "max": 16777215, "unit": "scalar" }, "name": "DD01 raw", "hidden": true}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "DD04"}, "freq": 5,
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "DD04"}, "freq": 5, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "EVOQUE_CAR_T", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "In-car temperature"}
   ]},
@@ -838,7 +838,7 @@
   "signals": [
     {"id": "EVOQUE_RR_WHL_SPD", "path": "Tires", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"}
   ]},
-{ "hdr": "7E6", "rax": "7EE", "dbg": true, "cmd": {"22": "2808"}, "freq": 0.25,
+{ "hdr": "7E6", "rax": "7EE", "cmd": {"22": "2808"}, "freq": 0.25, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "EVOQUE_FL_WHL_SPD_7E6", "path": "Tires", "fmt": {           "len": 16, "max": 4276, "mul": 16313, "div": 250000, "unit": "kilometersPerHour" }, "name": "Front left wheel speed"},
     {"id": "EVOQUE_FR_WHL_SPD_7E6", "path": "Tires", "fmt": {"bix": 16, "len": 16, "max": 4276, "mul": 16313, "div": 250000, "unit": "kilometersPerHour" }, "name": "Front right wheel speed"},
