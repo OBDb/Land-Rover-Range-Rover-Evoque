@@ -10,5 +10,5 @@ test_cases:
     EVOQUE_RANGE_ROVER_BAT_V: 14.08
   response: 7E80562F4423700
 - expected_values:
-    EVOQUE_RANGE_ROVER_BAT_V: 14.62
-  response: 7E80562F442391C
+    EVOQUE_RANGE_ROVER_BAT_V: 14.86
+  response: 7E80562F4423A0C
