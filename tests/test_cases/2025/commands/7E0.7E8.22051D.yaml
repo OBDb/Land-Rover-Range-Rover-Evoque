@@ -1,11 +1,8 @@
 command_id: 7E0.7E8.22051D
 test_cases:
 - expected_values:
-    EVOQUE_CYL_HEAD_T: 89
-  response: 7E80462051D81
+    EVOQUE_CYL_HEAD_T: 69
+  response: 7E80462051D6D
 - expected_values:
-    EVOQUE_CYL_HEAD_T: 90
-  response: 7E80462051D82
-- expected_values:
-    EVOQUE_CYL_HEAD_T: 94
-  response: 7E80462051D86
+    EVOQUE_CYL_HEAD_T: 106
+  response: 7E80462051D92

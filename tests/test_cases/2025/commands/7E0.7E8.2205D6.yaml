@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     EVOQUE_AUXILIARY_CLT_PMP: 0
   response: 7E8046205D600
+- expected_values:
+    EVOQUE_AUXILIARY_CLT_PMP: 99.60784
+  response: 7E8046205D6FE

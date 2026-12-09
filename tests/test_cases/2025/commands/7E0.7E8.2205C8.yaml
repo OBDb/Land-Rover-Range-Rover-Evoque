@@ -4,5 +4,8 @@ test_cases:
     EVOQUE_EGR_LOW_P: 0
   response: 7E8056205C80006
 - expected_values:
-    EVOQUE_EGR_LOW_P: 0
-  response: 7E8056205C80059
+    EVOQUE_EGR_LOW_P: 0.01
+  response: 7E8056205C8FFEE
+- expected_values:
+    EVOQUE_EGR_LOW_P: 0.01
+  response: 7E8056205C8FFFF

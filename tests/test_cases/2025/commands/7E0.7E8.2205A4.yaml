@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.2205A4
 test_cases:
 - expected_values:
-    EVOQUE_OIL_PMP_SOLENOID_POS: 49.01961
-  response: 7E8046205A47D
+    EVOQUE_OIL_PMP_SOLENOID_POS: 32.94118
+  response: 7E8046205A454
 - expected_values:
-    EVOQUE_OIL_PMP_SOLENOID_POS: 51.37255
-  response: 7E8046205A483
+    EVOQUE_OIL_PMP_SOLENOID_POS: 54.90196
+  response: 7E8046205A48C
