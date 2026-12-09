@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22DD04
+test_cases:
+- expected_values:
+    EVOQUE_CAR_T: 22
+  response: 7E90462DD043E

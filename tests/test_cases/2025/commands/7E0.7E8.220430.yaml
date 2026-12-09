@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220430
+test_cases:
+- expected_values:
+    EVOQUE_EXH_GAS_VOLUMETRIC: 0
+  response: 7E80562043000A6
+- expected_values:
+    EVOQUE_EXH_GAS_VOLUMETRIC: 0.78431
+  response: '7E8056204300282'
+- expected_values:
+    EVOQUE_EXH_GAS_VOLUMETRIC: 3.52941
+  response: '7E8056204300993'

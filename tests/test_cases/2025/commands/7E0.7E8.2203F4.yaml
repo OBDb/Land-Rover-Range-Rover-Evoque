@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2203F4
+test_cases:
+- expected_values:
+    EVOQUE_EXH_GAS_T_SENS_1: 195
+  response: 7E8046203F427
+- expected_values:
+    EVOQUE_EXH_GAS_T_SENS_1: 295
+  response: 7E8046203F43B
+- expected_values:
+    EVOQUE_EXH_GAS_T_SENS_1: 330
+  response: 7E8046203F442
+- expected_values:
+    EVOQUE_EXH_GAS_T_SENS_1: 335
+  response: 7E8046203F443
