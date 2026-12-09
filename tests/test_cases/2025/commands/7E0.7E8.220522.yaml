@@ -4,8 +4,5 @@ test_cases:
     EVOQUE_FUEL_T: 20
   response: 7E8046205223C
 - expected_values:
-    EVOQUE_FUEL_T: 24
-  response: '7E80462052240'
-- expected_values:
-    EVOQUE_FUEL_T: 28
-  response: '7E80462052244'
+    EVOQUE_FUEL_T: 47
+  response: '7E80462052257'

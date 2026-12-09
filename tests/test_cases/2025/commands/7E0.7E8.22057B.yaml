@@ -5,4 +5,13 @@ test_cases:
   response: 7E80762057B00000000
 - expected_values:
     EVOQUE_TOO_HIGH_OIL_T: 0
+  response: 7E80762057B00080000
+- expected_values:
+    EVOQUE_TOO_HIGH_OIL_T: 0
   response: 7E80762057B01000000
+- expected_values:
+    EVOQUE_TOO_HIGH_OIL_T: 0
+  response: 7E80762057B40080000
+- expected_values:
+    EVOQUE_TOO_HIGH_OIL_T: 0
+  response: 7E80762057B41000000

@@ -1,11 +1,11 @@
 command_id: 7E0.7E8.220415
 test_cases:
 - expected_values:
-    EVOQUE_EOP: 88
-  response: '7E8056204150058'
+    EVOQUE_EOP: 87
+  response: '7E8056204150057'
 - expected_values:
-    EVOQUE_EOP: 89
-  response: '7E8056204150059'
+    EVOQUE_EOP: 254
+  response: 7E80562041500FE
 - expected_values:
-    EVOQUE_EOP: 226
-  response: 7E80562041500E2
+    EVOQUE_EOP: 256
+  response: '7E8056204150100'

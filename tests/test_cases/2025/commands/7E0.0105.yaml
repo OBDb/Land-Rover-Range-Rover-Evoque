@@ -4,5 +4,10 @@ test_cases:
     ECT: 10
   response: '7E803410532'
 - expected_values:
+    ECT: 61
+  response: |-
+    7E803410565
+    7E803410565
+- expected_values:
     ECT: 94
   response: '7E803410586'
