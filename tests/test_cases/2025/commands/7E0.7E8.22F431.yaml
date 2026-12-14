@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     EVOQUE_RANGE_ROVER_DIST_SINCE_CLR: 1024
   response: 7E80562F4310400
+- expected_values:
+    EVOQUE_RANGE_ROVER_DIST_SINCE_CLR: 1282
+  response: 7E80562F4310502
