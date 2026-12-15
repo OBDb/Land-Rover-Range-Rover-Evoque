@@ -9,6 +9,11 @@ test_cases:
     7E804415E0007
     7E804415E0007
 - expected_values:
+    FUEL_RATE: 2.15
+  response: |-
+    7E804415E002B
+    7E804415E002B
+- expected_values:
     FUEL_RATE: 4.5
   response: |-
     7E804415E005A
