@@ -4,5 +4,5 @@ test_cases:
     BAT_SOC: 52.94118
   response: 7E803415B87
 - expected_values:
-    BAT_SOC: 69.80392
-  response: 7E803415BB2
+    BAT_SOC: 71.37255
+  response: 7E803415BB6
