@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     EVOQUE_RANGE_ROVER_BARO: 102
   response: 7E80462F43366
+- expected_values:
+    EVOQUE_RANGE_ROVER_BARO: 103
+  response: 7E80462F43367
