@@ -9,5 +9,10 @@ test_cases:
     7E803415B9F
     7E803415B9F
 - expected_values:
-    BAT_SOC: 73.33333
-  response: 7E803415BBB
+    BAT_SOC: 63.13725
+  response: |-
+    7E803415BA1
+    7E803415BA1
+- expected_values:
+    BAT_SOC: 96.07843
+  response: 7E803415BF5
