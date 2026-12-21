@@ -1,0 +1,32 @@
+command_id: 7E0.017A
+test_cases:
+- expected_values:
+    DPF1_DP: 1
+    DPF1_DP_SUP: 1
+    DPF1_INP: 0
+    DPF1_INP_SUP: 0
+    DPF1_OUTP: 0
+    DPF1_OUTP_SUP: 0
+  response: |-
+    7E81009417A01006400
+    7E82100000000000000
+- expected_values:
+    DPF1_DP: 2.44
+    DPF1_DP_SUP: 1
+    DPF1_INP: 0
+    DPF1_INP_SUP: 0
+    DPF1_OUTP: 0
+    DPF1_OUTP_SUP: 0
+  response: |-
+    7E81009417A0100F400
+    7E82100000000000000
+- expected_values:
+    DPF1_DP: 7.68
+    DPF1_DP_SUP: 1
+    DPF1_INP: 0
+    DPF1_INP_SUP: 0
+    DPF1_OUTP: 0
+    DPF1_OUTP_SUP: 0
+  response: |-
+    7E81009417A01030000
+    7E82100000000000000
