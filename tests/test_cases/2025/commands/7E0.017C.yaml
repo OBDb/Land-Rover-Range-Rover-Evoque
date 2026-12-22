@@ -1,6 +1,18 @@
 command_id: 7E0.017C
 test_cases:
 - expected_values:
+    DPF1_INT: 35.9
+    DPF1_INT_SUP: 1
+    DPF1_OUTT: 24.2
+    DPF1_OUTT_SUP: 1
+    DPF2_INT: -40
+    DPF2_INT_SUP: 0
+    DPF2_OUTT: -40
+    DPF2_OUTT_SUP: 0
+  response: |-
+    7E8100B417C0302F702
+    7E82182000000000000
+- expected_values:
     DPF1_INT: 38.5
     DPF1_INT_SUP: 1
     DPF1_OUTT: 8.9
@@ -12,6 +24,18 @@ test_cases:
   response: |-
     7E8100B417C03031101
     7E821E9000000000000
+- expected_values:
+    DPF1_INT: 68
+    DPF1_INT_SUP: 1
+    DPF1_OUTT: 36.9
+    DPF1_OUTT_SUP: 1
+    DPF2_INT: -40
+    DPF2_INT_SUP: 0
+    DPF2_OUTT: -40
+    DPF2_OUTT_SUP: 0
+  response: |-
+    7E8100B417C03043803
+    7E82101000000000000
 - expected_values:
     DPF1_INT: 137.5
     DPF1_INT_SUP: 1
@@ -36,6 +60,18 @@ test_cases:
   response: |-
     7E8100B417C0308FD07
     7E82193000000000000
+- expected_values:
+    DPF1_INT: 202.2
+    DPF1_INT_SUP: 1
+    DPF1_OUTT: 103.9
+    DPF1_OUTT_SUP: 1
+    DPF2_INT: -40
+    DPF2_INT_SUP: 0
+    DPF2_OUTT: -40
+    DPF2_OUTT_SUP: 0
+  response: |-
+    7E8100B417C03097605
+    7E8219F000000000000
 - expected_values:
     DPF1_INT: 216.1
     DPF1_INT_SUP: 1
