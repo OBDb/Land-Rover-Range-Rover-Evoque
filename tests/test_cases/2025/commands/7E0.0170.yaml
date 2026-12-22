@@ -32,6 +32,21 @@ test_cases:
     7E821790C8000000200
 - expected_values:
     BP_A: BP_A_CL
+    BP_A_ACT: 100.5
+    BP_A_ACT_SUP: 1
+    BP_A_CMD: 102.28125
+    BP_A_CMD_SUP: 1
+    BP_A_SUP: 1
+    BP_B_ACT: 0
+    BP_B_ACT_SUP: 0
+    BP_B_CMD: 100.28125
+    BP_B_CMD_SUP: 0
+    BP_B_SUP: 0
+  response: |-
+    7E8100C4170070CC90C
+    7E821900C8900000200
+- expected_values:
+    BP_A: BP_A_CL
     BP_A_ACT: 95.71875
     BP_A_ACT_SUP: 1
     BP_A_CMD: 102.375
@@ -60,21 +75,6 @@ test_cases:
   response: |-
     7E8100C4170070CCC0C
     7E8218F0C9C00000200
-- expected_values:
-    BP_A: BP_A_CL
-    BP_A_ACT: 102.5
-    BP_A_ACT_SUP: 1
-    BP_A_CMD: 102.78125
-    BP_A_CMD_SUP: 1
-    BP_A_SUP: 1
-    BP_B_ACT: 0
-    BP_B_ACT_SUP: 0
-    BP_B_CMD: 100
-    BP_B_CMD_SUP: 0
-    BP_B_SUP: 0
-  response: |-
-    7E8100C4170070CD90C
-    7E821D00C8000000200
 - expected_values:
     BP_A: BP_A_CL
     BP_A_ACT: 100.1875
