@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2205CF
+test_cases:
+- expected_values:
+    EVOQUE_DEF_PURGE_PUMP_CMD_RAW: 0
+  response: '7E8046205CF00'
+- expected_values:
+    EVOQUE_DEF_PURGE_PUMP_CMD_RAW: 127
+  response: '7E8046205CF7F'
