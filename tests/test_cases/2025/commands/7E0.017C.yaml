@@ -73,6 +73,18 @@ test_cases:
     7E8100B417C03090108
     7E8216F000000000000
 - expected_values:
+    DPF1_INT: 195.5
+    DPF1_INT_SUP: 1
+    DPF1_OUTT: 190.4
+    DPF1_OUTT_SUP: 1
+    DPF2_INT: -40
+    DPF2_INT_SUP: 0
+    DPF2_OUTT: -40
+    DPF2_OUTT_SUP: 0
+  response: |-
+    7E8100B417C03093309
+    7E82100000000000000
+- expected_values:
     DPF1_INT: 215.8
     DPF1_INT_SUP: 1
     DPF1_OUTT: 252.8
