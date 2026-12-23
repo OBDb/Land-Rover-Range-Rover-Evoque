@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220598
+test_cases:
+- expected_values:
+    EVOQUE_DPF_MAX_SOOT_LOAD_RAW: 47
+  response: '7E805620598002F'
+- expected_values:
+    EVOQUE_DPF_MAX_SOOT_LOAD_RAW: 48
+  response: '7E8056205980030'
+- expected_values:
+    EVOQUE_DPF_MAX_SOOT_LOAD_RAW: 49
+  response: '7E8056205980031'

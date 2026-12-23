@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2205D0
+test_cases:
+- expected_values:
+    EVOQUE_DEF_PUMP_CMD_RAW: 0
+  response: '7E8046205D000'
+- expected_values:
+    EVOQUE_DEF_PUMP_CMD_RAW: 1
+  response: '7E8046205D001'
