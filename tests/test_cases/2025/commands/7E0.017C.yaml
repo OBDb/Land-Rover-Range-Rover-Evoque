@@ -87,15 +87,15 @@ test_cases:
 - expected_values:
     DPF1_INT: 215.8
     DPF1_INT_SUP: 1
-    DPF1_OUTT: 252.8
+    DPF1_OUTT: 220.3
     DPF1_OUTT_SUP: 1
     DPF2_INT: -40
     DPF2_INT_SUP: 0
     DPF2_OUTT: -40
     DPF2_OUTT_SUP: 0
   response: |-
-    7E8100B417C0309FE0B
-    7E82170000000000000
+    7E8100B417C0309FE0A
+    7E8212B000000000000
 - expected_values:
     DPF1_INT: 285.6
     DPF1_INT_SUP: 1
