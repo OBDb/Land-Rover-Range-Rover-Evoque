@@ -1,17 +1,17 @@
 command_id: 7E0.017C
 test_cases:
 - expected_values:
-    DPF1_INT: 10.8
+    DPF1_INT: 9.6
     DPF1_INT_SUP: 1
-    DPF1_OUTT: 7.2
+    DPF1_OUTT: 5.9
     DPF1_OUTT_SUP: 1
     DPF2_INT: -40
     DPF2_INT_SUP: 0
     DPF2_OUTT: -40
     DPF2_OUTT_SUP: 0
   response: |-
-    7E8100B417C0301FC01
-    7E821D8000000000000
+    7E8100B417C0301F001
+    7E821CB000000000000
 - expected_values:
     DPF1_INT: 40.2
     DPF1_INT_SUP: 1
