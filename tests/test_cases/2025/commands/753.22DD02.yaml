@@ -12,3 +12,12 @@ test_cases:
 - expected_values:
     EVOQUE_12V_BATTERY: 14.75
   response: 75B0462DD023B
+- expected_values:
+    EVOQUE_12V_BATTERY: 12.25
+  response: 7E80462DD0231
+- expected_values:
+    EVOQUE_12V_BATTERY: 14.75
+  response: 7E80462DD023B
+- expected_values:
+    EVOQUE_12V_BATTERY: 15
+  response: 7E80462DD023C

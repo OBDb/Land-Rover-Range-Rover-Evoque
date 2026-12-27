@@ -4,8 +4,8 @@ test_cases:
     EVOQUE_EOP: 87
   response: '7E8056204150057'
 - expected_values:
-    EVOQUE_EOP: 254
-  response: 7E80562041500FE
+    EVOQUE_EOP: 255
+  response: 7E80562041500FF
 - expected_values:
     EVOQUE_EOP: 256
   response: '7E8056204150100'
