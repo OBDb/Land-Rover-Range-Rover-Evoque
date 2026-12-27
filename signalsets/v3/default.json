@@ -379,6 +379,10 @@
   "signals": [
     {"id": "EVOQUE_TOO_HIGH_OIL_T", "path": "Battery", "fmt": {"bix": 13, "len": 1, "max": 1, "unit": "offon" }, "name": "Too high oil temperature in turbocharger bearings"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0598"}, "freq": 30, "dbgfilter": { "to": 2024, "from": 2026 },
+  "signals": [
+    {"id": "EVOQUE_DPF_MAX_SOOT_LOAD", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "percent" }, "name": "Diesel particulate filter maximum soot load"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0599"}, "freq": 5,
   "signals": [
     {"id": "EVOQUE_TURBOCHARGER_T_TOO", "path": "Battery", "fmt": {"bix": 21, "len": 1, "max": 1, "unit": "offon" }, "name": "Turbocharger temperature too high"}
@@ -390,6 +394,14 @@
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "05C8"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "EVOQUE_EGR_LOW_P", "path": "Engine", "fmt": {"bix": 7, "len": 1, "max": 0.01, "div": 100, "unit": "offon" }, "name": "Exhaust gas recirculation low pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "05CF"}, "freq": 5, "dbgfilter": { "to": 2024, "from": 2026 },
+  "signals": [
+    {"id": "EVOQUE_DEF_PURGE_PUMP_CMD", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Diesel exhaust fluid purge pump command"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "05D0"}, "freq": 5, "dbgfilter": { "to": 2024, "from": 2026 },
+  "signals": [
+    {"id": "EVOQUE_DEF_PUMP_CMD", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Diesel exhaust fluid pump command"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "05D6"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
@@ -421,6 +433,10 @@
     {"id": "EVOQUE_QTY_CORR_CYL_2", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "unknown" }, "name": "Quantity correction for, cylinder 2"},
     {"id": "EVOQUE_QTY_CORR_CYL_3", "path": "Engine", "fmt": {"bix": 32, "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "unknown" }, "name": "Quantity correction for, cylinder 3"},
     {"id": "EVOQUE_QTY_CORR_CYL_4", "path": "Engine", "fmt": {"bix": 48, "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "unknown" }, "name": "Quantity correction for, cylinder 4"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "061F"}, "freq": 30, "dbgfilter": { "to": 2024, "from": 2026 },
+  "signals": [
+    {"id": "EVOQUE_DPF_SOOT_MASS", "path": "Engine", "fmt": { "len": 16, "max": 100, "mul": 20, "div": 13107, "unit": "unknown" }, "name": "Diesel particulate filter soot mass"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1172"}, "freq": 1,
   "signals": [
@@ -844,10 +860,6 @@
     {"id": "EVOQUE_FR_WHL_SPD_7E6", "path": "Tires", "fmt": {"bix": 16, "len": 16, "max": 4276, "mul": 16313, "div": 250000, "unit": "kilometersPerHour" }, "name": "Front right wheel speed"},
     {"id": "EVOQUE_RL_WHL_SPD_7E6", "path": "Tires", "fmt": {"bix": 32, "len": 16, "max": 4276, "mul": 16313, "div": 250000, "unit": "kilometersPerHour" }, "name": "Rear left wheel speed"},
     {"id": "EVOQUE_RR_WHL_SPD_7E6", "path": "Tires", "fmt": {"bix": 48, "len": 16, "max": 4276, "mul": 16313, "div": 250000, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"}
-  ]},
-  {"hdr":"7E0","rax":"7E8","cmd":{"22":"0598"},"freq":30,"filter":{"from":2025,"to":2025},"dbg":true,"signals":[{"id":"EVOQUE_DPF_MAX_SOOT_LOAD_RAW","path":"Engine","fmt":{"len":16,"max":65535,"unit":"scalar"},"name":"DPF maximum soot load (raw)","description":"Candidate open-loop maximum soot load, named by the Velar signalset. MY2025 Evoque returns two big-endian bytes; physical scale and distinction from SAE normalized regeneration trigger remain unverified."}]},
-  {"hdr":"7E0","rax":"7E8","cmd":{"22":"061F"},"freq":30,"filter":{"from":2025,"to":2025},"dbg":true,"signals":[{"id":"EVOQUE_DPF_SOOT_MASS_RAW","path":"Engine","fmt":{"len":16,"max":65535,"unit":"scalar"},"name":"DPF soot mass (raw)","description":"Candidate soot mass, named by the Velar signalset. MY2025 Evoque returns two big-endian bytes; Velar uses raw * 15259 / 10000000 with an unknown unit. Physical scale and unit are not independently validated on Evoque."}]},
-  {"hdr":"7E0","rax":"7E8","cmd":{"22":"05CF"},"freq":5,"filter":{"from":2025,"to":2025},"dbg":true,"signals":[{"id":"EVOQUE_DEF_PURGE_PUMP_CMD_RAW","path":"Engine","fmt":{"len":8,"max":255,"unit":"scalar"},"name":"DEF purge pump command (raw)","description":"Candidate commanded purge pump duty cycle from JLR service literature. Observed 0x00 at idle and 0x7F temporarily at two engine shutdowns, then 0x00. Physical percentage scaling is unverified."}]},
-  {"hdr":"7E0","rax":"7E8","cmd":{"22":"05D0"},"freq":5,"filter":{"from":2025,"to":2025},"dbg":true,"signals":[{"id":"EVOQUE_DEF_PUMP_CMD_RAW","path":"Engine","fmt":{"len":8,"max":255,"unit":"scalar"},"name":"DEF pump command (raw)","description":"Candidate commanded reductant pump duty cycle from JLR service literature. Observed 0x00 and 0x01 at restart and during driving. Whether the byte is a state or duty cycle and its scaling remain unverified."}]}
+  ]}
 ]
 }

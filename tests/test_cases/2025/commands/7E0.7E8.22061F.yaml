@@ -1,11 +1,14 @@
 command_id: 7E0.7E8.22061F
 test_cases:
 - expected_values:
-    EVOQUE_DPF_SOOT_MASS_RAW: 7536
-  response: '7E80562061F1D70'
+    EVOQUE_DPF_SOOT_MASS: 9.03944
+  response: 7E80562061F1724
 - expected_values:
-    EVOQUE_DPF_SOOT_MASS_RAW: 7543
-  response: '7E80562061F1D77'
+    EVOQUE_DPF_SOOT_MASS: 11.71893
+  response: 7E80562061F1E00
 - expected_values:
-    EVOQUE_DPF_SOOT_MASS_RAW: 7759
-  response: '7E80562061F1E4F'
+    EVOQUE_DPF_SOOT_MASS: 12.49866
+  response: 7E80562061F1FFF
+- expected_values:
+    EVOQUE_DPF_SOOT_MASS: 27.8294
+  response: 7E80562061F473E
