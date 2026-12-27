@@ -1,0 +1,47 @@
+command_id: 7E0.0171
+test_cases:
+- expected_values:
+    VGT_A_ACT: 49.80392
+    VGT_A_ACT_SUP: 1
+    VGT_A_CMD: 49.80392
+    VGT_A_CMD_SUP: 1
+    VGT_A_STAT: VGT_A_CL
+    VGT_A_STAT_SUP: 1
+    VGT_B_ACT: 0
+    VGT_B_ACT_SUP: 0
+    VGT_B_CMD: 0
+    VGT_B_CMD_SUP: 0
+    VGT_B_STAT_SUP: 0
+  response: |-
+    7E810084171077F7F00
+    7E82100020000000000
+- expected_values:
+    VGT_A_ACT: 84.31373
+    VGT_A_ACT_SUP: 1
+    VGT_A_CMD: 84.70588
+    VGT_A_CMD_SUP: 1
+    VGT_A_STAT: VGT_A_CL
+    VGT_A_STAT_SUP: 1
+    VGT_B_ACT: 0
+    VGT_B_ACT_SUP: 0
+    VGT_B_CMD: 0
+    VGT_B_CMD_SUP: 0
+    VGT_B_STAT_SUP: 0
+  response: |-
+    7E81008417107D8D700
+    7E82100020000000000
+- expected_values:
+    VGT_A_ACT: 84.70588
+    VGT_A_ACT_SUP: 1
+    VGT_A_CMD: 84.70588
+    VGT_A_CMD_SUP: 1
+    VGT_A_STAT: VGT_A_CL
+    VGT_A_STAT_SUP: 1
+    VGT_B_ACT: 0
+    VGT_B_ACT_SUP: 0
+    VGT_B_CMD: 0
+    VGT_B_CMD_SUP: 0
+    VGT_B_STAT_SUP: 0
+  response: |-
+    7E81008417107D8D800
+    7E82100020000000000
