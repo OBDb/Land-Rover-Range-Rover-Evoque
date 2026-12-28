@@ -1,0 +1,26 @@
+command_id: 7E0.0178
+test_cases:
+- expected_values:
+    EGT11: 243.5
+    EGT11_SUP: 1
+    EGT12: 211.4
+    EGT12_SUP: 1
+    EGT13: 209.9
+    EGT13_SUP: 1
+    EGT14: 175.6
+    EGT14_SUP: 1
+  response: |-
+    7E8100B41780F0B1309
+    7E821D209C3086C0000
+- expected_values:
+    EGT11: 270.7
+    EGT11_SUP: 1
+    EGT12: 215.9
+    EGT12_SUP: 1
+    EGT13: 213
+    EGT13_SUP: 1
+    EGT14: 179.4
+    EGT14_SUP: 1
+  response: |-
+    7E8100B41780F0C2309
+    7E821FF09E208920000
