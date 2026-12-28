@@ -16,7 +16,7 @@ test_cases:
     7E810084171077F7F00
     7E82100020000000000
 - expected_values:
-    VGT_A_ACT: 84.31373
+    VGT_A_ACT: 83.92157
     VGT_A_ACT_SUP: 1
     VGT_A_CMD: 84.70588
     VGT_A_CMD_SUP: 1
@@ -28,10 +28,10 @@ test_cases:
     VGT_B_CMD_SUP: 0
     VGT_B_STAT_SUP: 0
   response: |-
-    7E81008417107D8D700
+    7E81008417107D8D600
     7E82100020000000000
 - expected_values:
-    VGT_A_ACT: 84.70588
+    VGT_A_ACT: 85.09804
     VGT_A_ACT_SUP: 1
     VGT_A_CMD: 84.70588
     VGT_A_CMD_SUP: 1
@@ -43,5 +43,5 @@ test_cases:
     VGT_B_CMD_SUP: 0
     VGT_B_STAT_SUP: 0
   response: |-
-    7E81008417107D8D800
+    7E81008417107D8D900
     7E82100020000000000
