@@ -1,8 +1,14 @@
 command_id: 7E0.010C
 test_cases:
 - expected_values:
+    RPM: 750
+  response: 7E804410C0BB8
+- expected_values:
     RPM: 1105.5
   response: 7E804410C1146
 - expected_values:
     RPM: 1206
   response: 7E804410C12D8
+- expected_values:
+    RPM: 1856
+  response: 7E804410C1D00

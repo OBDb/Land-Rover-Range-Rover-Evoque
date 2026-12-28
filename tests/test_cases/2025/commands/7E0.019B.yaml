@@ -1,0 +1,12 @@
+command_id: 7E0.019B
+test_cases:
+- expected_values:
+    DEF_CON: 32.75
+    DEF_CON_SUP: 1
+    DEF_LVL: 59.21569
+    DEF_LVL_SUP: 1
+    DEF_T: 10
+    DEF_TYPE: Urea too high
+    DEF_TYPE_SUP: 0
+    DEF_T_SUP: 1
+  response: 7E806419B0E833297
