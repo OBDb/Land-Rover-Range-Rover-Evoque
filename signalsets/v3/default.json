@@ -278,6 +278,10 @@
   "signals": [
     {"id": "EVOQUE_EXH_CAM_POS_ACTUATOR_B_1", "path": "Engine", "fmt": {"bix": 7, "len": 1, "max": 0.00305, "mul": 19997, "div": 6553500, "unit": "offon" }, "name": "Exhaust camshaft position actuator, B - duty cycle bank 1"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0322"}, "freq": 15, "filter": {"from": 2025, "to": 2025},
+  "signals": [
+    {"id": "EVOQUE_MAP_CORRECTED", "path": "Engine", "fmt": {"len": 8, "max": 255, "unit": "kilopascal"}, "name": "Corrected intake manifold absolute pressure", "description": "Manufacturer-specific corrected absolute pressure; 1 kPa per count, validated on MY2025 diesel. Similar to SAE MAP (F40B), not gauge boost pressure. Saturates at the 8-bit limit."}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "033E"}, "freq": 1,
   "signals": [
     {"id": "EVOQUE_BOOST_ABS_P_RAW", "path": "Engine", "fmt": { "len": 16, "max": 500, "mul": 100, "div": 13107, "unit": "kilopascal" }, "name": "Boost absolute pressure raw value"}
@@ -469,6 +473,10 @@
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "DD01"}, "freq": 600, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "EVOQUE_RANGE_ROVER_ODO", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "nullmin": 0, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "DD02"}, "freq": 30, "filter": {"from": 2025, "to": 2025},
+  "signals": [
+    {"id": "EVOQUE_ECU_SUPPLY_V", "path": "Engine", "fmt": {"len": 8, "max": 63.75, "div": 4, "unit": "volts"}, "name": "Main ECU supply voltage", "description": "Engine ECU supply DID, distinct request from the 753 DD02 battery signal. MY2025 diesel logs support 0.25 V per count; values were 0.18 V higher on average than SAE control module voltage F442 in paired samples."}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F401"}, "freq": 600, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
