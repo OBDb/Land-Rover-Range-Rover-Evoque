@@ -1,6 +1,22 @@
 command_id: 7E0.016D
 test_cases:
 - expected_values:
+    FRP_A: 30900
+    FRP_A_CMD: 30760
+    FRP_A_CMD_SUP: 1
+    FRP_A_SUP: 1
+    FRP_B: 0
+    FRP_B_CMD: 0
+    FRP_B_CMD_SUP: 0
+    FRP_B_SUP: 0
+    FRT_A: -40
+    FRT_A_SUP: 0
+    FRT_B: -40
+    FRT_B_SUP: 0
+  response: |-
+    7E8100D416D030C040C
+    7E82112000000000000
+- expected_values:
     FRP_A: 29900
     FRP_A_CMD: 30800
     FRP_A_CMD_SUP: 1
@@ -18,7 +34,7 @@ test_cases:
     7E821AE000000000000
 - expected_values:
     FRP_A: 30240
-    FRP_A_CMD: 31080
+    FRP_A_CMD: 31000
     FRP_A_CMD_SUP: 1
     FRP_A_SUP: 1
     FRP_B: 0
@@ -30,8 +46,24 @@ test_cases:
     FRT_B: -40
     FRT_B_SUP: 0
   response: |-
-    7E8100D416D030C240B
+    7E8100D416D030C1C0B
     7E821D0000000000000
+- expected_values:
+    FRP_A: 30560
+    FRP_A_CMD: 31280
+    FRP_A_CMD_SUP: 1
+    FRP_A_SUP: 1
+    FRP_B: 0
+    FRP_B_CMD: 0
+    FRP_B_CMD_SUP: 0
+    FRP_B_SUP: 0
+    FRT_A: -40
+    FRT_A_SUP: 0
+    FRT_B: -40
+    FRT_B_SUP: 0
+  response: |-
+    7E8100D416D030C380B
+    7E821F0000000000000
 - expected_values:
     FRP_A: 23960
     FRP_A_CMD: 32280
@@ -81,8 +113,8 @@ test_cases:
     7E8100D416D0311FC10
     7E821D6000000000000
 - expected_values:
-    FRP_A: 63880
-    FRP_A_CMD: 64520
+    FRP_A: 185300
+    FRP_A_CMD: 185440
     FRP_A_CMD_SUP: 1
     FRP_A_SUP: 1
     FRP_B: 0
@@ -94,37 +126,5 @@ test_cases:
     FRT_B: -40
     FRT_B_SUP: 0
   response: |-
-    7E8100D416D03193418
-    7E821F4000000000000
-- expected_values:
-    FRP_A: 91920
-    FRP_A_CMD: 92200
-    FRP_A_CMD_SUP: 1
-    FRP_A_SUP: 1
-    FRP_B: 0
-    FRP_B_CMD: 0
-    FRP_B_CMD_SUP: 0
-    FRP_B_SUP: 0
-    FRT_A: -40
-    FRT_A_SUP: 0
-    FRT_B: -40
-    FRT_B_SUP: 0
-  response: |-
-    7E8100D416D03240423
-    7E821E8000000000000
-- expected_values:
-    FRP_A: 183300
-    FRP_A_CMD: 183480
-    FRP_A_CMD_SUP: 1
-    FRP_A_SUP: 1
-    FRP_B: 0
-    FRP_B_CMD: 0
-    FRP_B_CMD_SUP: 0
-    FRP_B_SUP: 0
-    FRT_A: -40
-    FRT_A_SUP: 0
-    FRT_B: -40
-    FRT_B_SUP: 0
-  response: |-
-    7E8100D416D0347AC47
-    7E8219A000000000000
+    7E8100D416D03487048
+    7E82162000000000000
