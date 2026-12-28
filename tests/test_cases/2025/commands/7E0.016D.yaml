@@ -49,6 +49,22 @@ test_cases:
     7E8100D416D030C9C09
     7E8215C000000000000
 - expected_values:
+    FRP_A: 35840
+    FRP_A_CMD: 36380
+    FRP_A_CMD_SUP: 1
+    FRP_A_SUP: 1
+    FRP_B: 0
+    FRP_B_CMD: 0
+    FRP_B_CMD_SUP: 0
+    FRP_B_SUP: 0
+    FRT_A: -40
+    FRT_A_SUP: 0
+    FRT_B: -40
+    FRT_B_SUP: 0
+  response: |-
+    7E8100D416D030E360E
+    7E82100000000000000
+- expected_values:
     FRP_A: 43100
     FRP_A_CMD: 46040
     FRP_A_CMD_SUP: 1
@@ -64,22 +80,6 @@ test_cases:
   response: |-
     7E8100D416D0311FC10
     7E821D6000000000000
-- expected_values:
-    FRP_A: 51340
-    FRP_A_CMD: 51560
-    FRP_A_CMD_SUP: 1
-    FRP_A_SUP: 1
-    FRP_B: 0
-    FRP_B_CMD: 0
-    FRP_B_CMD_SUP: 0
-    FRP_B_SUP: 0
-    FRT_A: -40
-    FRT_A_SUP: 0
-    FRT_B: -40
-    FRT_B_SUP: 0
-  response: |-
-    7E8100D416D03142414
-    7E8210E000000000000
 - expected_values:
     FRP_A: 63880
     FRP_A_CMD: 64520
