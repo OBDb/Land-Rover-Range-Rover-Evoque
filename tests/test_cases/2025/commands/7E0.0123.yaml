@@ -1,8 +1,8 @@
 command_id: 7E0.0123
 test_cases:
 - expected_values:
-    FRP: 27920
-  response: 7E80441230AE8
+    FRP: 25620
+  response: 7E80441230A02
 - expected_values:
     FRP: 35840
   response: 7E80441230E00
